@@ -1,0 +1,11 @@
+# Build artifacts
+*.exe
+*.out
+*.o
+*.obj
+*.pdb
+*.ilk
+banking_system
+
+# Local runtime data files
+*.dat
